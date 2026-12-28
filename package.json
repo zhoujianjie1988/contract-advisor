@@ -1,0 +1,52 @@
+{
+  "name": "contract-advisor",
+  "version": "0.3.0",
+  "description": "Local-first deterministic engineering contract governance CLI, thin zero-key stdio MCP server, portable cross-host Skill, and Orca Bot template.",
+  "license": "MIT",
+  "author": "zhoujianjie1988",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "bin": {
+    "contract-advisor": "./bin/contract-advisor.mjs",
+    "contract-advisor-mcp": "./mcp/server.mjs"
+  },
+  "files": [
+    "dist",
+    "bin",
+    "mcp",
+    "kit",
+    "bot",
+    "skills",
+    "scripts",
+    "orca-plugin.json",
+    ".claude-plugin",
+    ".codex-plugin",
+    ".mcp.json",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "tsc",
+    "test": "node --test tests/*.test.mjs",
+    "check": "npm run typecheck && npm run build && npm test"
+  },
+  "keywords": [
+    "contract-advisor",
+    "openspec",
+    "md-asset-spec",
+    "governance",
+    "mcp",
+    "cli",
+    "skills",
+    "orca-plugin",
+    "local-first"
+  ],
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "typescript": "^5.8.2"
+  }
+}
