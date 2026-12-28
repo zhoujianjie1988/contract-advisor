@@ -1,0 +1,16 @@
+{
+  "name": "contract-advisor",
+  "displayName": "Contract-Advisor",
+  "version": "0.3.0",
+  "description": "Local-first deterministic engineering contract governance CLI, thin 5-tool zero-key stdio MCP server, portable Skill, and Git-snapshotted Markdown contract registry.",
+  "author": {
+    "name": "zhoujianjie1988"
+  },
+  "skills": "./skills",
+  "mcpServers": {
+    "contract_advisor": {
+      "command": "node",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/mcp/server.mjs"]
+    }
+  }
+}

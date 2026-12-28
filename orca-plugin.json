@@ -1,0 +1,40 @@
+{
+  "manifestVersion": 2,
+  "execution": "trusted-worker",
+  "id": "contract-advisor",
+  "name": "Contract-Advisor（契约参谋）",
+  "version": "0.3.0",
+  "description": "Local-first deterministic engineering contract governance CLI, thin zero-key stdio MCP server (5 read-only/precheck tools), portable Skill, and Bot template.",
+  "engines": {
+    "orca": ">=1.4.291"
+  },
+  "capabilities": [
+    { "kind": "workspace:read" },
+    { "kind": "settings:own" }
+  ],
+  "contributes": {
+    "settings": [
+      {
+        "key": "contractsDir",
+        "title": "契约母库目录",
+        "description": "留空时默认使用 ~/.orca/contracts（独立于 Obsidian Vault）。",
+        "type": "string",
+        "default": ""
+      },
+      {
+        "key": "botName",
+        "title": "治理 Bot 名称",
+        "description": "负责契约咨询仲裁与草稿入库的 Orca Bot 名称，默认「契约参谋」。",
+        "type": "string",
+        "default": "契约参谋"
+      }
+    ],
+    "mcpServers": [
+      {
+        "name": "contract_advisor",
+        "command": "node",
+        "args": ["mcp/server.mjs"]
+      }
+    ]
+  }
+}

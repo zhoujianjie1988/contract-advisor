@@ -1,0 +1,22 @@
+{
+  "name": "contract-advisor",
+  "version": "0.3.0",
+  "description": "Local-first deterministic engineering contract governance CLI, thin 5-tool zero-key stdio MCP server, portable Skill, and Git-snapshotted Markdown contract registry.",
+  "author": {
+    "name": "zhoujianjie1988"
+  },
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Contract-Advisor",
+    "shortDescription": "Deterministic local-first engineering contract router, linter, and governance toolkit",
+    "longDescription": "Manage reusable engineering contracts (OpenSpec, md-asset-spec, custom policies) and cross-contract glue cards in plain Markdown with 4-axis routing, <=5 hard guardrail enforcement, provenance checking, secret/path leakage linting, and Git-revertable governance.",
+    "category": "Developer Tools",
+    "capabilities": [],
+    "defaultPrompt": [
+      "Route engineering contracts for this new feature before planning using contract_route.",
+      "Lint my local contracts registry and report any index drift, broken provenance tags, or leakage.",
+      "Precheck this proposed contract draft with contract_check_draft before applying."
+    ]
+  }
+}

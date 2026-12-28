@@ -1,0 +1,18 @@
+schema: spec-driven
+context: |
+  Project: contract-advisor — deterministic local-first contract registry CLI,
+  thin stdio MCP server, portable cross-host Skill, Bot SOUL template, and
+  cross-host plugin manifests (Orca / Claude Code / Codex).
+  Runtime: Node >= 22, pure TypeScript (ESM), zero runtime npm dependencies,
+  zero embedded LLM API keys, zero external LLM calls.
+  Safety invariants:
+  - Never mutate a user's live ~/.orca/contracts, ~/.orca/bots, or ~/.gemini directories in tests.
+  - Preserve immutable card history: preserve created_at on update, soft-archive to _archived/, and snapshot via local Git commits with safe git revert rollback.
+  - Zero personal local paths, secrets, or private project data in tracked repo files.
+rules:
+  specs:
+    - Describe external observable behavior, CLI/MCP contracts, and edge cases using SHALL/MUST and WHEN/THEN scenarios only.
+    - Do not reference internal class names, helper functions, or private module layouts inside spec.md files.
+  tasks:
+    - Every task must specify an explicit verification command or assertion.
+    - Co-locate unit and integration tests within each feature phase (V0.1, V0.2, V0.3) instead of deferring all testing to the end.

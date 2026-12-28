@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "contract_advisor": {
+      "command": "node",
+      "args": ["./mcp/server.mjs"]
+    }
+  }
+}
